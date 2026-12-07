@@ -1,6 +1,13 @@
 terraform {
+  required_version = ">= 1.3"
   required_providers {
-    google = ">= 6.18"
-    random = "~> 3.6"
+    google = {
+      source  = "hashicorp/google"
+      version = ">= 6.18, < 9.0"
+    }
+    random = {
+      source  = "hashicorp/random"
+      version = ">= 3.6"
+    }
   }
 }
